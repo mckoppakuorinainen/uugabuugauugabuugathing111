@@ -1,0 +1,386 @@
+ROB RUN - Offsets / RVA
+Source: IL2CPP dump.cs (xvorost/exploitlab), metadata 39, x86_64
+GameAssembly.dll: ImageBase=0x180000000, TimeDateStamp=0x6B0EC449, SizeOfImage=0x9085000
+IL2CPP type-info table RVA: 0x86D94D0
+Metadata base RVA: 0x86D9578
+GameAssembly SHA-256: 03003754353ff08380dc8e91920f2c77f7977b370d413083acfe9b4bc65c18ab
+global-metadata.dat SHA-256: 23bed54126a2b89e9c78cfdbd59dc3be2bc14a5817823cf057cde33984618cc9
+ 
+=== Static Field Globals (RVA, GameAssembly.dll) ===
+WorldModel = 0x81D36C8 (1/20 method refs)
+BattleCameraModel = 0x81CB420 (2/17 method refs)
+WorldEntitiesModel = 0x81D0710 (56/347 method refs)
+BattleCharacterModel = 0x8196748 (1/106 method refs)
+ 
+=== WorldModel ===
+WorldModel.<WorldEntitiesModel>k__BackingField = 0x38
+ 
+=== WorldEntitiesModel ===
+WorldEntitiesModel._notSpawnedBattleCharacters = 0x10
+WorldEntitiesModel._battleCharacters = 0x18
+WorldEntitiesModel._containers = 0x20
+WorldEntitiesModel._accessEntities = 0x28
+WorldEntitiesModel._securityAlarms = 0x30
+WorldEntitiesModel._loots = 0x38
+WorldEntitiesModel._vehicleLoots = 0x40
+WorldEntitiesModel._doors = 0x48
+WorldEntitiesModel._kinematicObjectsControllers = 0x50
+WorldEntitiesModel._vehicles = 0x58
+WorldEntitiesModel._cars = 0x60
+WorldEntitiesModel._helicopters = 0x68
+WorldEntitiesModel._openCloseRequests = 0x78
+WorldEntitiesModel._unlockEntities = 0x80
+WorldEntitiesModel._breachEntities = 0x88
+WorldEntitiesModel._metalDetectors = 0x90
+WorldEntitiesModel._staticLootObjects = 0x98
+WorldEntitiesModel._randomLootObjects = 0xA0
+WorldEntitiesModel._interactEntities = 0xA8
+WorldEntitiesModel._lootNodes = 0xB0
+WorldEntitiesModel._securityPanels = 0xB8
+WorldEntitiesModel._vehicleTrunks = 0xC0
+WorldEntitiesModel._cargos = 0xC8
+WorldEntitiesModel._collectionCargos = 0xD0
+WorldEntitiesModel._collections = 0xD8
+WorldEntitiesModel._cargoOpenWorkbenches = 0xE0
+WorldEntitiesModel._cargoOpenWorkbenchSlots = 0xE8
+WorldEntitiesModel._cargoExchangeWorkbenches = 0xF0
+WorldEntitiesModel._cargoExchangeWorkbenchSlots = 0xF8
+WorldEntitiesModel._buildingCargos = 0x100
+WorldEntitiesModel._subscribeEntities = 0x108
+WorldEntitiesModel._safeDoors = 0x110
+WorldEntitiesModel._safeClosePanels = 0x118
+WorldEntitiesModel._vigilantNpc = 0x120
+WorldEntitiesModel._storages = 0x128
+WorldEntitiesModel._storageInventories = 0x130
+WorldEntitiesModel._plotContainerInventories = 0x138
+WorldEntitiesModel._plotContainers = 0x140
+WorldEntitiesModel._shelvings = 0x148
+WorldEntitiesModel._plots = 0x150
+WorldEntitiesModel._moneyWorkbenches = 0x158
+WorldEntitiesModel._lootInventories = 0x160
+WorldEntitiesModel._containerInventories = 0x168
+WorldEntitiesModel._vehicleLootInventories = 0x170
+WorldEntitiesModel._cargoOpenWorkbenchSlotInventories = 0x178
+WorldEntitiesModel._bollards = 0x180
+WorldEntitiesModel._vehicleSpawnerModel = 0x188
+WorldEntitiesModel._buildings = 0x190
+WorldEntitiesModel._enterLeaveVehicleRequests = 0x198
+WorldEntitiesModel._grenades = 0x1A0
+WorldEntitiesModel._cargoInventorySlots = 0x1A8
+WorldEntitiesModel._hideObjects = 0x1B0
+WorldEntitiesModel._cargoExchangers = 0x1B8
+WorldEntitiesModel._playerObservers = 0x1C0
+WorldEntitiesModel._settlementCashModels = 0x1C8
+WorldEntitiesModel._plotVehicles = 0x1D0
+WorldEntitiesModel._plotCars = 0x1D8
+WorldEntitiesModel._plotHelicopters = 0x1E0
+WorldEntitiesModel._plotVehicleTrunks = 0x1E8
+WorldEntitiesModel._vehicleTrunkInventories = 0x1F0
+WorldEntitiesModel._plotBuilderSlots = 0x1F8
+WorldEntitiesModel._carGarages = 0x200
+WorldEntitiesModel._helicopterGarages = 0x208
+WorldEntitiesModel._locationDoors = 0x210
+WorldEntitiesModel._builderDoors = 0x218
+WorldEntitiesModel._furnitureLoots = 0x220
+WorldEntitiesModel._furnitureLootEntityInventories = 0x228
+WorldEntitiesModel._furnitureLootInventories = 0x230
+WorldEntitiesModel._buildingLoots = 0x238
+WorldEntitiesModel._builderLootEntityInventories = 0x240
+WorldEntitiesModel._builderLootInventories = 0x248
+WorldEntitiesModel._windowBlindsModel = 0x250
+WorldEntitiesModel._cumulativeChargersModel = 0x258
+WorldEntitiesModel._locationEventCargoSpawnPoints = 0x260
+WorldEntitiesModel._cashLootNodes = 0x268
+WorldEntitiesModel._pointsOfInterest = 0x270
+WorldEntitiesModel._defenseBlockPublicModels = 0x278
+WorldEntitiesModel._defenseBlockPrivateModels = 0x280
+WorldEntitiesModel._waterZones = 0x288
+WorldEntitiesModel._firstAidCabinetModels = 0x290
+WorldEntitiesModel._holdingCells = 0x298
+WorldEntitiesModel._buyers = 0x2A0
+WorldEntitiesModel._buyerInventories = 0x2A8
+WorldEntitiesModel._copEquipBoxes = 0x2B0
+WorldEntitiesModel._copRewardBoxes = 0x2B8
+WorldEntitiesModel._cargoProductionWorkbenches = 0x2C0
+WorldEntitiesModel._cargoProductionWorkbenchResultCargoSlots = 0x2C8
+WorldEntitiesModel._cargoChargeWorkbenches = 0x2D0
+WorldEntitiesModel._cryptoWorkbenchPublicModels = 0x2D8
+WorldEntitiesModel._cryptoWorkbenchPrivateModels = 0x2E0
+WorldEntitiesModel._architectTables = 0x2E8
+WorldEntitiesModel._plotLoots = 0x2F0
+WorldEntitiesModel._plotLaunderingCables = 0x2F8
+WorldEntitiesModel._personalRepositoryModels = 0x300
+WorldEntitiesModel._policeBadgeRepositoryModels = 0x308
+WorldEntitiesModel._lootableObjectGroups = 0x310
+WorldEntitiesModel._bots = 0x318
+WorldEntitiesModel._alarmLocationDescription = 0x320
+WorldEntitiesModel._locationContainers = 0x328
+WorldEntitiesModel._locationBreakableColliderSets = 0x330
+WorldEntitiesModel._breakableColliderModels = 0x338
+WorldEntitiesModel._vigilantNpcBuildings = 0x340
+WorldEntitiesModel._buildingsByLootNodes = 0x348
+WorldEntitiesModel._buildingsByCumulativeChargers = 0x350
+WorldEntitiesModel._lootObjectsBuildings = 0x358
+WorldEntitiesModel._cargoBuildings = 0x360
+WorldEntitiesModel._safeDoorBuildings = 0x368
+WorldEntitiesModel._securityAlarmBuildings = 0x370
+WorldEntitiesModel._locationBuildings = 0x378
+WorldEntitiesModel._slotPlotModels = 0x380
+WorldEntitiesModel._plotSlotByEntity = 0x388
+WorldEntitiesModel._containerByInventory = 0x390
+WorldEntitiesModel._buyerByInventory = 0x398
+WorldEntitiesModel._cargoOpenWorkbenchSlotByInventory = 0x3A0
+WorldEntitiesModel._storageByInventory = 0x3A8
+WorldEntitiesModel._plotContainerByInventory = 0x3B0
+WorldEntitiesModel._cargoOpenWorkbenchBySlot = 0x3B8
+WorldEntitiesModel._npcDescriptions = 0x3C0
+WorldEntitiesModel._cargoInventorySlotIds = 0x3C8
+WorldEntitiesModel._vehicleTrunkInventoriesModelByCargoInventorySlot = 0x3D0
+WorldEntitiesModel._vehicleLootInventoryByCargoInventorySlot = 0x3D8
+WorldEntitiesModel._cargoSellers = 0x3E0
+WorldEntitiesModel._planningBoardDescriptions = 0x3E8
+WorldEntitiesModel._outbuildingByPlotCar = 0x3F0
+WorldEntitiesModel._outbuildingByPlotHelicopter = 0x3F8
+WorldEntitiesModel._outbuildingByCargoProductionWorkbench = 0x400
+WorldEntitiesModel._furnitureLootInventoryByPageInventory = 0x408
+WorldEntitiesModel._furnitureLootInventoryByCargoInventorySlot = 0x410
+WorldEntitiesModel._builderLootInventoryByPageInventory = 0x418
+WorldEntitiesModel._builderLootInventoryByCargoInventorySlot = 0x420
+WorldEntitiesModel._buildingLootByInventory = 0x428
+WorldEntitiesModel._builderLootInventoryOwnerPositions = 0x430
+WorldEntitiesModel._plotBuilderSlotsEntityIdToParentSlotsEntityId = 0x438
+WorldEntitiesModel._shelvingByCargoInventorySlot = 0x440
+WorldEntitiesModel._defenseBlockPublicModelsByEntity = 0x448
+WorldEntitiesModel._barterTraders = 0x450
+WorldEntitiesModel._characterLaunderers = 0x458
+WorldEntitiesModel._cashWithdrawal = 0x460
+WorldEntitiesModel._bankManagers = 0x468
+WorldEntitiesModel._cargoProductionWorkbenchByResultCargoSlot = 0x470
+WorldEntitiesModel._rouletteModels = 0x478
+ 
+=== BattleCharacterModel ===
+BattleCharacterModel.<PrivateModel>k__BackingField = 0x10
+BattleCharacterModel.<Id>k__BackingField = 0x38
+BattleCharacterModel.<Data>k__BackingField = 0x40
+BattleCharacterModel.<Config>k__BackingField = 0x48
+BattleCharacterModel.<Transform>k__BackingField = 0x58
+BattleCharacterModel.<ReplicatedTransform>k__BackingField = 0x60
+BattleCharacterModel.<LookDirection>k__BackingField = 0x70
+BattleCharacterModel.<IsDead>k__BackingField = 0xF0
+BattleCharacterModel.<SkeletonModel>k__BackingField = 0x138
+BattleCharacterModel.<Weapon>k__BackingField = 0x150
+BattleCharacterModel.<CrouchModel>k__BackingField = 0x160
+BattleCharacterModel.<Nickname>k__BackingField = 0x1C0
+BattleCharacterModel.<InVehicleModel>k__BackingField = 0x1D0
+BattleCharacterModel.<StateModel>k__BackingField = 0x1E8
+BattleCharacterModel.<BattleStanceModel>k__BackingField = 0x1F8
+BattleCharacterModel.<PlayerBattleModel>k__BackingField = 0x260
+ 
+=== CharacterTransformModel ===
+CharacterTransformModel.<X>k__BackingField = 0x10
+CharacterTransformModel.<Y>k__BackingField = 0x14
+CharacterTransformModel.<Z>k__BackingField = 0x18
+CharacterTransformModel.<Pitch>k__BackingField = 0x1C
+CharacterTransformModel.<Yaw>k__BackingField = 0x20
+CharacterTransformModel.<Roll>k__BackingField = 0x24
+ 
+=== TransformModel ===
+TransformModel._x = 0x10
+TransformModel._y = 0x18
+TransformModel._z = 0x20
+TransformModel._rx = 0x28
+TransformModel._ry = 0x30
+TransformModel._rz = 0x38
+ 
+=== CharacterReplicatedTransformModel ===
+CharacterReplicatedTransformModel._position = 0x10
+CharacterReplicatedTransformModel._rx = 0x18
+CharacterReplicatedTransformModel._ry = 0x20
+CharacterReplicatedTransformModel._rz = 0x28
+ 
+=== BattleCharacterData ===
+BattleCharacterData.<CommonData>k__BackingField = 0x20
+BattleCharacterData.<PrivateData>k__BackingField = 0x28
+BattleCharacterData.<PublicData>k__BackingField = 0x30
+ 
+=== BattleCharacterCommonData ===
+BattleCharacterCommonData.<Role>k__BackingField = 0x20
+BattleCharacterCommonData.<ItemInHands>k__BackingField = 0xB8
+ 
+=== BattleCharacterPrivateData ===
+BattleCharacterPrivateData.<Health>k__BackingField = 0x38
+ 
+=== BattleCharacterPublicData ===
+BattleCharacterPublicData.<HasArmor>k__BackingField = 0x38
+BattleCharacterPublicData.<VestArmor>k__BackingField = 0x40
+ 
+=== WeaponModel ===
+WeaponModel._itemInHands = 0x10
+ 
+=== CrouchModel ===
+CrouchModel._isCrouching = 0x10
+ 
+=== BattleStanceModel ===
+BattleStanceModel._battleStance = 0x18
+ 
+=== PlayerBattleModel ===
+PlayerBattleModel.<Data>k__BackingField = 0x10
+ 
+=== BattleCameraModel ===
+BattleCameraModel.<Position>k__BackingField = 0x10
+BattleCameraModel.<Orientation>k__BackingField = 0x1C
+BattleCameraModel.<Forward>k__BackingField = 0x3C
+BattleCameraModel.<Right>k__BackingField = 0x48
+BattleCameraModel.<Up>k__BackingField = 0x54
+BattleCameraModel.<DistanceToFollowTarget>k__BackingField = 0x60
+ 
+=== HealthModel ===
+HealthModel._health = 0x10
+HealthModel._isDead = 0x18
+HealthModel._maxAmount = 0x20
+ 
+=== ContainerModel ===
+ContainerModel.<PositionModel>k__BackingField = 0x28
+ 
+=== DoorModel ===
+DoorModel.<State>k__BackingField = 0x30
+DoorModel.<Position>k__BackingField = 0x38
+ 
+=== DoorStateModel ===
+DoorStateModel._state = 0x10
+ 
+=== LootModel ===
+LootModel.<InteractPositionModel>k__BackingField = 0x28
+ 
+=== VehicleLootModel ===
+VehicleLootModel.<InteractPositionModel>k__BackingField = 0x28
+ 
+=== PositionModel ===
+PositionModel.<X>k__BackingField = 0x10
+PositionModel.<Y>k__BackingField = 0x14
+PositionModel.<Z>k__BackingField = 0x18
+ 
+=== InteractPositionModel ===
+InteractPositionModel.<X>k__BackingField = 0x10
+InteractPositionModel.<Y>k__BackingField = 0x14
+InteractPositionModel.<Z>k__BackingField = 0x18
+ 
+=== InVehicleModel ===
+InVehicleModel._entityId = 0x10
+InVehicleModel._vehicleType = 0x20
+ 
+=== BattleCharacterStateModel ===
+BattleCharacterStateModel._characterHiddenStateModel = 0x20
+ 
+=== CharacterHideObjectStateModel ===
+CharacterHideObjectStateModel._hideObjectEntityIdData = 0x10
+ 
+=== HideObjectModel ===
+HideObjectModel._entityId = 0x10
+HideObjectModel.<Description>k__BackingField = 0x18
+ 
+=== LocationHideObjectDescription ===
+LocationHideObjectDescription.<EntityId>k__BackingField = 0x20
+LocationHideObjectDescription.<HideObjectDescriptionFunc>k__BackingField = 0x28
+LocationHideObjectDescription.<Position>k__BackingField = 0x30
+LocationHideObjectDescription.<Orientation>k__BackingField = 0x3C
+LocationHideObjectDescription.<InteractPoint>k__BackingField = 0x4C
+ 
+=== Start.UnityEntry ===
+Start.UnityEntry._game = 0x28
+ 
+=== Game.Game ===
+Game.Game.<GameModel>k__BackingField = 0xE0
+ 
+=== Game.GameModel ===
+Game.GameModel._battleModel = 0x10
+ 
+=== Game.Battle.BattleModel ===
+Game.Battle.BattleModel.<BattleEntitiesModel>k__BackingField = 0x90
+Game.Battle.BattleModel.<AimTargetModel>k__BackingField = 0x198
+Game.Battle.BattleModel.<BattleCameraModel>k__BackingField = 0x358
+Game.Battle.BattleModel.<BattleCharacterSlotsModel>k__BackingField = 0x4D0
+Game.Battle.BattleModel.<VoiceChatBattleRoomModel>k__BackingField = 0x630
+ 
+=== Game.Battle.BattleEntitiesModel ===
+Game.Battle.BattleEntitiesModel._models = 0x50
+Game.Battle.BattleEntitiesModel._worldEntitiesModel = 0x60
+Game.Battle.BattleEntitiesModel._characterSlotModel = 0x80
+ 
+=== Game.Battle.BattleEntitiesUpdater ===
+Game.Battle.BattleEntitiesUpdater._battleEntitiesModel = 0x18
+Game.Battle.BattleEntitiesUpdater._battleModel = 0x70
+Game.Battle.BattleEntitiesUpdater._characterEntityViews = 0x110
+Game.Battle.BattleEntitiesUpdater._carEntityViews = 0x118
+Game.Battle.BattleEntitiesUpdater._helicopterEntityViews = 0x120
+ 
+=== Game.Battle.Entities.Player.Updaters.BattleAimTargetUpdater ===
+Game.Battle.Entities.Player.Updaters.BattleAimTargetUpdater._battleEntitiesModel = 0x30
+Game.Battle.Entities.Player.Updaters.BattleAimTargetUpdater._cinemachineBrain = 0x48
+ 
+=== Game.Global.VoiceChat.VoiceChatRoomModel ===
+Game.Global.VoiceChat.VoiceChatRoomModel.ParticipantsModel = 0x38
+ 
+=== Game.Global.VoiceChat.VoiceChatParticipantsModel ===
+Game.Global.VoiceChat.VoiceChatParticipantsModel._participantStringIdToModels = 0x18
+ 
+=== Game.Battle.VoiceChat.VoiceChatBattleParticipantModel ===
+Game.Battle.VoiceChat.VoiceChatBattleParticipantModel.<SlotDescription>k__BackingField = 0x38
+Game.Battle.VoiceChat.VoiceChatBattleParticipantModel.<HideObjectEntityId>k__BackingField = 0x64
+ 
+=== Game.Global.VoiceChat.VoiceChatRoomParticipantModel ===
+Game.Global.VoiceChat.VoiceChatRoomParticipantModel.<ProductUserIdString>k__BackingField = 0x18
+Game.Global.VoiceChat.VoiceChatRoomParticipantModel.<IsSpeaking>k__BackingField = 0x21
+ 
+=== Models.Models.BattleCharacterSlots.BattleCharacterSlotsModel ===
+Models.Models.BattleCharacterSlots.BattleCharacterSlotsModel._slots = 0x10
+ 
+=== Models.Models.BattleCharacterSlots.BattleCharacterSlotModel ===
+Models.Models.BattleCharacterSlots.BattleCharacterSlotModel._data_1 = 0x10
+Models.Models.BattleCharacterSlots.BattleCharacterSlotModel.<Description>k__BackingField = 0x18
+Models.Models.BattleCharacterSlots.BattleCharacterSlotModel.<Nickname>k__BackingField = 0x20
+ 
+=== Models.Data.BattleCharacterSlotData ===
+Models.Data.BattleCharacterSlotData.<EntityId>k__BackingField = 0x20
+Models.Data.BattleCharacterSlotData.<ClanTag>k__BackingField = 0x30
+Models.Data.BattleCharacterSlotData.<Nickname>k__BackingField = 0x30  (legacy alias; now ClanTag in dump)
+Models.Data.BattleCharacterSlotData.<EOSProductUserId>k__BackingField = 0x40
+ 
+=== Models.Models.VehicleSeats.VehicleSeatsModel ===
+Models.Models.VehicleSeats.VehicleSeatsModel._data_1 = 0x10
+ 
+=== Models.Data.Vehicle.VehicleSeatData ===
+Models.Data.Vehicle.VehicleSeatData.<Occupied>k__BackingField = 0x20
+Models.Data.Vehicle.VehicleSeatData.<EntityId>k__BackingField = 0x28
+ 
+=== Models.Models.Car.CarModel ===
+Models.Models.Car.CarModel.<Id>k__BackingField = 0x10
+Models.Models.Car.CarModel.<OwnerRole>k__BackingField = 0x48
+Models.Models.Car.CarModel.<Description>k__BackingField = 0x78
+Models.Models.Car.CarModel.<Transform>k__BackingField = 0xC0
+Models.Models.Car.CarModel.<Seats>k__BackingField = 0xE0
+ 
+=== Models.Models.Helicopter.HelicopterModel ===
+Models.Models.Helicopter.HelicopterModel.<Id>k__BackingField = 0x10
+Models.Models.Helicopter.HelicopterModel.<Description>k__BackingField = 0x48
+Models.Models.Helicopter.HelicopterModel.<Transform>k__BackingField = 0x70
+Models.Models.Helicopter.HelicopterModel.<Seats>k__BackingField = 0x90
+Models.Models.Helicopter.HelicopterModel.<OwnerRole>k__BackingField = 0xE8
+ 
+=== Models.Models.InputModel ===
+Models.Models.InputModel._inputData = 0x10
+Models.Models.InputModel._isTriggered = 0x10
+Models.Models.InputModel._frameCount = 0x14
+Models.Models.InputModel._hasInput = 0x108
+ 
+=== Models.Models.ShotResultModel ===
+Models.Models.ShotResultModel.k__BackingField[0] = 0x10
+Models.Models.ShotResultModel.k__BackingField[1] = 0x18
+Models.Models.ShotResultModel.k__BackingField[2] = 0x20
+Models.Models.ShotResultModel.k__BackingField[3] = 0x28
+Models.Models.ShotResultModel.k__BackingField[4] = 0x30
+ 
+=== Models.Models.AimTargetModel ===
+Models.Models.AimTargetModel.k__BackingField[0] = 0x10
+Models.Models.AimTargetModel.k__BackingField[1] = 0x14
+Models.Models.AimTargetModel.k__BackingField[2] = 0x18
