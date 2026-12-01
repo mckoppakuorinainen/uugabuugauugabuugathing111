@@ -1,8 +1,8 @@
 {
   "game": "Rob Run",
   "active": true,
-  "dumped_at": "2026-12-01 22:21",
-  "count": 330,
+  "dumped_at": "2026-12-01 22:46",
+  "count": 331,
   "offsets": {
     "battle_model_ti": 136615656,
     "battle_entities": 144,
@@ -333,6 +333,7 @@
     "cham_skin_ti": 136651168,
     "cham_mesh_ti": 136201208,
     "cham_sex_ti": 136580304,
-    "cham_res_ti": 136258480
+    "cham_res_ti": 136258480,
+    "freecam_update": 98979200
   }
 }
