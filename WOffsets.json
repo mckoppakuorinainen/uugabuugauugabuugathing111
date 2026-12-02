@@ -1,7 +1,7 @@
 {
   "game": "Rob Run",
   "active": true,
-  "dumped_at": "2026-12-01 21:21",
+  "dumped_at": "2026-12-02 16:55",
   "count": 333,
   "offsets": {
     "battle_model_ti": 136834720,
@@ -69,9 +69,9 @@
     "cam_right": 72,
     "cam_up": 84,
     "world_entities": 96,
-    "player": 208,
+    "player": 24,
     "battle_characters": 24,
-    "player_server": 32,
+    "player_server": 16,
     "dict_entries": 24,
     "entry_key": 8,
     "entry_value": 16,
